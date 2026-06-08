@@ -1,0 +1,60 @@
+@import 'tailwindcss';
+
+:root {
+  --sidebar-bg: #0f172a;
+  --sidebar-border: #1e293b;
+  --primary: #3b82f6;
+  --primary-dark: #2563eb;
+  --foreground: #0f172a;
+  --muted: #64748b;
+  --surface: #ffffff;
+  --border: #e2e8f0;
+  --accent: #f1f5f9;
+  --destructive: #ef4444;
+}
+
+@theme inline {
+  --font-sans: var(--font-basic), ui-sans-serif, system-ui, -apple-system,
+    BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-destructive: var(--destructive);
+
+  /* Tone down the heaviest weights a notch so nothing looks too bold. */
+  --font-weight-medium: 400;
+  --font-weight-semibold: 500;
+  --font-weight-bold: 600;
+}
+
+html {
+  /* Slightly smaller base so all rem-based sizing scales down a touch. */
+  font-size: 15px;
+}
+
+html,
+body {
+  font-family: var(--font-basic), ui-sans-serif, system-ui, -apple-system,
+    BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+  color: var(--foreground);
+  background: #f8fafc;
+  /* Render lighter strokes so text looks a little thinner / less bold. */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
